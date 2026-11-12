@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 6" width="100%" height="6" preserveAspectRatio="none" role="presentation">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#00d9ff"/>
+      <stop offset="0.25" stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#ff4ecd"/>
+      <stop offset="0.75" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#00d9ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="6" rx="3" fill="url(#g)"/>
+</svg>
