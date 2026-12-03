@@ -5,7 +5,12 @@
 
 # Nahid Ibn Zaman
 
-[LinkedIn](https://www.linkedin.com/in/nahid-ibn-zaman-9ba02a3b4/) · [Email](mailto:nahidzaman1996271@gmail.com) · [YouTube](https://youtube.com/@NahidZaman-du3eh) · [X](https://x.com/NahidZa72741754)
+<p>
+  <a href="https://www.linkedin.com/in/nahid-ibn-zaman-9ba02a3b4/"><img src="./assets/pixel-studio/linkedin-badge.svg" width="112" height="34" alt="LinkedIn"></a>
+  <a href="mailto:nahidzaman1996271@gmail.com"><img src="./assets/pixel-studio/email-badge.svg" width="92" height="34" alt="Email"></a>
+  <a href="https://youtube.com/@NahidZaman-du3eh"><img src="./assets/pixel-studio/youtube-badge.svg" width="115" height="34" alt="YouTube"></a>
+  <a href="https://x.com/NahidZa72741754"><img src="./assets/pixel-studio/x-badge.svg" width="63" height="34" alt="X"></a>
+</p>
 
 I'm a Software Engineering student at **Daffodil International University**. I build explainable ML systems and web apps, often over a hackathon weekend. Right now I'm working on **FloodLens**, a street-level flood forecasting tool for Bangladesh.
 
