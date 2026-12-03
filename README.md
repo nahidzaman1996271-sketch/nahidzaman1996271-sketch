@@ -1,61 +1,65 @@
-<a href="https://github.com/nahidzaman1996271-sketch">
-  <img src="./assets/hero.svg" width="100%" alt="Nahid Ibn Zaman — Software Engineering @ DIU. AI/ML systems and full-stack. 5 hackathons, 1,000+ problems solved, Microsoft Certified DP-700." />
-</a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pixel-studio/monsoon-studio.png">
+  <img src="./assets/pixel-studio/monsoon-studio.gif" width="100%" alt="Nahid Ibn Zaman’s pixel-art studio in Dhaka. Rain passes over the skyline, a FloodLens map pulses on the monitor, and a cat naps by the window.">
+</picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nahid-ibn-zaman-9ba02a3b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nahidzaman1996271@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/NahidZa72741754"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://youtube.com/@NahidZaman-du3eh"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nahidzaman1996271-sketch&label=views&color=00D9FF&style=for-the-badge" alt="Profile views" />
-</p>
+# Nahid Ibn Zaman
 
-I'm a 5th-semester Software Engineering student at **Daffodil International University** who learns by entering hackathons and shipping whatever the weekend allows. Most of what's below has a live demo — click one before you read anything else.
+[LinkedIn](https://www.linkedin.com/in/nahid-ibn-zaman-9ba02a3b4/) · [Email](mailto:nahidzaman1996271@gmail.com) · [YouTube](https://youtube.com/@NahidZaman-du3eh) · [X](https://x.com/NahidZa72741754)
 
-- 🔭 Right now: **FloodLens**, street-level flood forecasting for Bangladesh
-- 🧠 Into: explainable ML, computer vision, optimization, and apps that work offline in a browser
-- ⚔️ Daily habit: DSA on LeetCode and Beecrowd — **1,000+ problems** and counting
-- 👑 Off the clock: Re:Zero. *Build first, ask questions later.*
+I'm a Software Engineering student at **Daffodil International University**. I build explainable ML systems and web apps, often over a hackathon weekend. Right now I'm working on **FloodLens**, a street-level flood forecasting tool for Bangladesh.
 
-<img src="./assets/divider.svg" width="100%" height="6" alt="" />
+**5 hackathons · 1,000+ problems solved · [Microsoft Certified DP-700](https://learn.microsoft.com/en-us/users/nahidibnzaman-7719/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
 
-## 🚀 Things I've built
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nahidzaman1996271-sketch.github.io/floodlens/"><img src="./assets/cards/floodlens.svg" width="100%" alt="FloodLens — Street-level flood impact forecasts turned into plain-language survival plans for Bangladesh. (Forecasting, Maps, Web)" /></a>
-      <p align="center"><a href="https://nahidzaman1996271-sketch.github.io/floodlens/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/floodlens">Code</a></p>
+      <img src="./assets/pixel-studio/floodlens.png" width="48" height="48" alt="">
+      <h3>FloodLens</h3>
+      <p>Street-level flood forecasts and plain-language safety plans for Bangladesh.</p>
+      <p><a href="https://nahidzaman1996271-sketch.github.io/floodlens/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/floodlens">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nahidzaman1996271-sketch.github.io/cluster-heartbeat/"><img src="./assets/cards/cluster-heartbeat.svg" width="100%" alt="Cluster Heartbeat — Predicts GPU cluster failures from telemetry and explains why with SHAP, not just an alert. (PyTorch, SHAP, FastAPI, Grafana)" /></a>
-      <p align="center"><a href="https://nahidzaman1996271-sketch.github.io/cluster-heartbeat/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/cluster-heartbeat">Code</a> · <a href="https://github.com/nahidzaman1996271-sketch/cluster-heartbeat-v2">v2</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://nahidzaman1996271-sketch.github.io/mati-landtech-2026/"><img src="./assets/cards/mati.svg" width="100%" alt="Mati — Check a land plot before you buy: SHA-256 sealed deeds, word-level tamper diff, plot risk analysis. (Vanilla JS, Leaflet, SHA-256)" /></a>
-      <p align="center"><a href="https://nahidzaman1996271-sketch.github.io/mati-landtech-2026/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/mati-landtech-2026">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://bup-cse-fest-2026-grid.onrender.com/docs"><img src="./assets/cards/gridwise.svg" width="100%" alt="GridWise — Reads an operator's notes with an LLM, then solves the cheapest 24-hour solar + battery + grid plan. (FastAPI, PuLP, Docker)" /></a>
-      <p align="center"><a href="https://bup-cse-fest-2026-grid.onrender.com/docs"><b>Live API</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/bup-cse-fest-2026-grid">Code</a></p>
+      <img src="./assets/pixel-studio/cluster-heartbeat.png" width="48" height="48" alt="">
+      <h3>Cluster Heartbeat</h3>
+      <p>Predicts GPU cluster failures from telemetry and uses SHAP to explain each alert.</p>
+      <p><a href="https://nahidzaman1996271-sketch.github.io/cluster-heartbeat/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/cluster-heartbeat">Code</a> · <a href="https://github.com/nahidzaman1996271-sketch/cluster-heartbeat-v2">v2</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final/releases/tag/v1.0.0"><img src="./assets/cards/study-mission.svg" width="100%" alt="Study Mission — Exam-prep planner with a Pomodoro timer, progress charts, and Gemini-powered coaching. (Kotlin, Jetpack Compose, Room)" /></a>
-      <p align="center"><a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final/releases/tag/v1.0.0"><b>Get the APK</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final">Code</a></p>
+      <img src="./assets/pixel-studio/mati.png" width="48" height="48" alt="">
+      <h3>Mati</h3>
+      <p>Checks land-plot risk and flags edits in SHA-256-sealed deeds.</p>
+      <p><a href="https://nahidzaman1996271-sketch.github.io/mati-landtech-2026/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/mati-landtech-2026">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nahidzaman1996271-sketch.github.io/shapes-using-hand-sign/"><img src="./assets/cards/shape-studio.svg" width="100%" alt="Shape Studio — Draw and move shapes in the air with hand tracking through your webcam. Nothing to install. (MediaPipe, JavaScript, Canvas)" /></a>
-      <p align="center"><a href="https://nahidzaman1996271-sketch.github.io/shapes-using-hand-sign/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/shapes-using-hand-sign">Code</a></p>
+      <img src="./assets/pixel-studio/gridwise.png" width="48" height="48" alt="">
+      <h3>GridWise</h3>
+      <p>Turns operator notes into a least-cost 24-hour plan for solar, battery, and grid power.</p>
+      <p><a href="https://bup-cse-fest-2026-grid.onrender.com/docs"><b>Live API</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/bup-cse-fest-2026-grid">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/pixel-studio/study-mission.png" width="48" height="48" alt="">
+      <h3>Study Mission</h3>
+      <p>Android exam planner with a Pomodoro timer, progress charts, and Gemini coaching.</p>
+      <p><a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final/releases/tag/v1.0.0"><b>Get the APK</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/pixel-studio/shape-studio.png" width="48" height="48" alt="">
+      <h3>Shape Studio</h3>
+      <p>Draw and move shapes in your browser using webcam hand tracking.</p>
+      <p><a href="https://nahidzaman1996271-sketch.github.io/shapes-using-hand-sign/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/shapes-using-hand-sign">Code</a></p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>More builds — all playable in the browser</b></summary>
+<summary><b>More builds</b></summary>
 <br />
 
 | | What it does | Try it |
@@ -71,9 +75,13 @@ I'm a 5th-semester Software Engineering student at **Daffodil International Univ
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" height="6" alt="" />
+## GitHub activity
 
-## 🏅 Wins & credentials
+![GitHub contribution calendar for the past year](./assets/pixel-studio/contributions.svg)
+
+[Current contribution history](https://github.com/nahidzaman1996271-sketch)
+
+## Wins & credentials
 
 | When | What |
 |:--|:--|
@@ -84,20 +92,10 @@ I'm a 5th-semester Software Engineering student at **Daffodil International Univ
 | Apr 2026 | Fundamentals of Data Structures in C — Simplilearn SkillUp |
 | Mar 2026 | Introduction to Discrete Mathematics — Wolfram U |
 
-<img src="./assets/divider.svg" width="100%" height="6" alt="" />
+## Tools I use
 
-## 🛠️ What I reach for
+- **ML & data** · Python, PyTorch, TensorFlow, SHAP, OpenCV, PuLP
+- **Web & mobile** · JavaScript, React, Node.js, Express, FastAPI, Flask, Kotlin, Jetpack Compose
+- **Systems & storage** · C, C++, Java, MySQL, SQLite, Docker, Grafana, Linux, Git
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,kotlin,js,react,nodejs,express,fastapi,flask,pytorch,tensorflow,opencv,mysql,sqlite,docker,grafana,linux,git&perline=10" alt="C++, C, Python, Java, Kotlin, JavaScript, React, Node.js, Express, FastAPI, Flask, PyTorch, TensorFlow, OpenCV, MySQL, SQLite, Docker, Grafana, Linux, Git" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nahidzaman1996271-sketch&theme=tokyonight&hide_border=true&background=0A0B1E&ring=8B5CF6&fire=FF4ECD&currStreakLabel=00D9FF&sideNums=00D9FF&currStreakNum=FFFFFF" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <sub>Open to internships, hackathon teams, and scholarship conversations — <a href="mailto:nahidzaman1996271@gmail.com">say hi</a>.</sub>
-</p>
-
-<img src="./assets/footer.svg" width="100%" alt="" />
+Open to internships, hackathon teams, and scholarship conversations. [Say hi](mailto:nahidzaman1996271@gmail.com).

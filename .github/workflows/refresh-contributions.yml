@@ -1,0 +1,37 @@
+name: Refresh contribution card
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-contributions.yml
+      - scripts/update_contributions.py
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-contribution-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Read the public calendar and update the card
+        run: python3 scripts/update_contributions.py "$GITHUB_REPOSITORY_OWNER" assets/pixel-studio/contributions.svg
+      - name: Publish changes
+        run: |
+          git add -- assets/pixel-studio/contributions.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution card'
+          git push origin HEAD:main
