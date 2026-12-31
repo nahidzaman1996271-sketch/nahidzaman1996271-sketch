@@ -14,7 +14,9 @@
 
 I'm a Software Engineering student at **Daffodil International University**. I build explainable ML systems and web apps, often over a hackathon weekend. Right now I'm working on **FloodLens**, a street-level flood forecasting tool for Bangladesh.
 
-**5 hackathons · 1,000+ problems solved · [Microsoft Certified DP-700](https://learn.microsoft.com/en-us/users/nahidibnzaman-7719/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
+**8 hackathons in 2026 · 970+ problems solved · [Microsoft Certified DP-700](https://learn.microsoft.com/en-us/users/nahidibnzaman-7719/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
+
+I'm looking for **remote, part-time internships** in AI agents, ML or backend engineering.
 
 ## Featured projects
 
@@ -55,10 +57,9 @@ I'm a Software Engineering student at **Daffodil International University**. I b
       <p><a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final/releases/tag/v1.0.0"><b>Get the APK</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/mobile-app-prep-for-final">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/pixel-studio/shape-studio.png" width="48" height="48" alt="">
-      <h3>Shape Studio</h3>
-      <p>Draw and move shapes in your browser using webcam hand tracking.</p>
-      <p><a href="https://nahidzaman1996271-sketch.github.io/shapes-using-hand-sign/"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/shapes-using-hand-sign">Code</a></p>
+      <h3>Dantokotha</h3>
+      <p>A dental clinic site whose three AI agents speak Bangla and English and ask before sharing your data.</p>
+      <p><a href="https://dantokotha-dental.netlify.app"><b>Live demo</b></a> · <a href="https://github.com/nahidzaman1996271-sketch/dantokotha">Code</a> · <a href="https://youtu.be/FCvosSmDbEw">Video</a></p>
     </td>
   </tr>
 </table>
@@ -75,7 +76,9 @@ I'm a Software Engineering student at **Daffodil International University**. I b
 | 🌦️ **Weather** | Real-time dashboard with live search, 5-day forecast, and sun/moon tracking | [Live](https://nahidzaman1996271-sketch.github.io/weather/) · [Code](https://github.com/nahidzaman1996271-sketch/weather) |
 | 🌳 **DSA Visualizers** | Step-through animations of queues and preorder tree traversal | [Queue](https://nahidzaman1996271-sketch.github.io/Queue-visualization/) · [Traversal](https://nahidzaman1996271-sketch.github.io/preorder-traversal/) |
 | ⏱️ **Attendance Tracker** | Anti-proxy classroom attendance with QR codes that rotate every 30 seconds and email OTP | Private repo — ask me |
-| 🦷 **SmileCare Dental** | Full-stack clinic management with admin, doctor, and patient roles (Node.js, Express 5, SQLite, JWT) | Private repo — ask me |
+| 🦷 **SmileCare Dental** | Full-stack clinic management with admin, doctor, and patient roles (Node.js, Express 5, SQLite, JWT) | [Live](https://smilecare-dental-cot0.onrender.com/) · [Code](https://github.com/nahidzaman1996271-sketch/smilecare-dental) |
+| 🛡️ **Night Watch** | Fraud decision API that stays correct when events arrive late, out of order or twice | [Live](https://night-watch-ruet-five.vercel.app/) · [Code](https://github.com/nahidzaman1996271-sketch/night-watch-ruet) |
+| 🖐️ **Shape Studio** | Draw and move shapes in your browser using webcam hand tracking | [Live](https://nahidzaman1996271-sketch.github.io/shapes-using-hand-sign/) · [Code](https://github.com/nahidzaman1996271-sketch/shapes-using-hand-sign) |
 | 🏆 **DSA & CP Vault** | 256 Beecrowd + 164 LeetCode + 551 contest solutions in C, C++, Java, and Python | [Code](https://github.com/nahidzaman1996271-sketch/All-my-codes-here-using-C-and-Cpp-) |
 
 </details>
@@ -90,17 +93,22 @@ I'm a Software Engineering student at **Daffodil International University**. I b
 
 | When | What |
 |:--|:--|
+| Dec 2026 | **Open Agentic Web Challenge**: built Dantokotha, three permission-asking agents |
+| Dec 2026 | **Team lead, FloodLens**: International AI Builders Congress, CloudCamp Bangladesh |
+| Nov 2026 | NASA Space Apps Challenge 2026 |
+| Aug 2026 | LofiStack Hackathon 2026: two working apps in a four-hour sprint |
+| 2026 | EY and Microsoft AI Skills Passport |
 | Oct 2026 | **Team Leader, Team Mati** — LandTech Innovation Hackathon, DIU |
 | Aug 2026 | **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** — [verify](https://learn.microsoft.com/en-us/users/nahidibnzaman-7719/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab) |
 | Jul 2026 | **Finalist, AI Innovation Hackathon 2026** — DIU & World AI Alliance, Team SLOW WALKER |
-| Jul 2026 | Erasmus+ Open Day 2026 — Erasmus Mundus Association, Bangladesh |
 | Apr 2026 | Fundamentals of Data Structures in C — Simplilearn SkillUp |
 | Mar 2026 | Introduction to Discrete Mathematics — Wolfram U |
 
 ## Tools I use
 
+- **AI & agents** · Claude API, Gemini, Ollama, RAG, MCP, GitHub Actions
 - **ML & data** · Python, PyTorch, TensorFlow, SHAP, OpenCV, PuLP
 - **Web & mobile** · JavaScript, React, Node.js, Express, FastAPI, Flask, Kotlin, Jetpack Compose
-- **Systems & storage** · C, C++, Java, MySQL, SQLite, Docker, Grafana, Linux, Git
+- **Systems & storage** · C, C++, Java, TypeScript, MySQL, Redis, SQLite, Docker, Grafana, Linux, Git
 
 Open to internships, hackathon teams, and scholarship conversations. [Say hi](mailto:nahidzaman1996271@gmail.com).
