@@ -14,7 +14,7 @@
 
 I'm a Software Engineering student at **Daffodil International University**. I build explainable ML systems and web apps, often over a hackathon weekend. Right now I'm working on **FloodLens**, a street-level flood forecasting tool for Bangladesh.
 
-**8 hackathons in 2026 · 970+ problems solved · [Microsoft Certified DP-700](https://learn.microsoft.com/en-us/users/nahidibnzaman-7719/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
+**8 hackathons in 2026 · 420+ problems solved · [Microsoft Certified DP-700](https://learn.microsoft.com/en-us/users/nahidibnzaman-7719/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab)**
 
 I'm looking for **remote, part-time internships** in AI agents, ML or backend engineering.
 
@@ -79,7 +79,7 @@ I'm looking for **remote, part-time internships** in AI agents, ML or backend en
 | 🦷 **SmileCare Dental** | Full-stack clinic management with admin, doctor, and patient roles (Node.js, Express 5, SQLite, JWT) | [Live](https://smilecare-dental-cot0.onrender.com/) · [Code](https://github.com/nahidzaman1996271-sketch/smilecare-dental) |
 | 🛡️ **Night Watch** | Fraud decision API that stays correct when events arrive late, out of order or twice | [Live](https://night-watch-ruet-five.vercel.app/) · [Code](https://github.com/nahidzaman1996271-sketch/night-watch-ruet) |
 | 🖐️ **Shape Studio** | Draw and move shapes in your browser using webcam hand tracking | [Live](https://nahidzaman1996271-sketch.github.io/shapes-using-hand-sign/) · [Code](https://github.com/nahidzaman1996271-sketch/shapes-using-hand-sign) |
-| 🏆 **DSA & CP Vault** | 256 Beecrowd + 164 LeetCode + 551 contest solutions in C, C++, Java, and Python | [Code](https://github.com/nahidzaman1996271-sketch/All-my-codes-here-using-C-and-Cpp-) |
+| 🏆 **DSA & CP Vault** | 256 Beecrowd + 164 LeetCode solutions, plus 550+ algorithm and lab programs, in C, C++, Java, and Python | [Code](https://github.com/nahidzaman1996271-sketch/All-my-codes-here-using-C-and-Cpp-) |
 
 </details>
 
